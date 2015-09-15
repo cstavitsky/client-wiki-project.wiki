@@ -1,0 +1,17 @@
+- Deploy to heroku!
+- Remove the word "index" from group index page
+- Need to show more articles
+- Add better timestamps to articles
+- Make time show on the left, name on right - in a more tabular fashion
+- Why is "the join this group" button still there?
+- Need to make editing by user possible!
+- Use ```raw``` to prevent rails from escaping produced html text
+- Login prompts to join the community ??
+- Show a list of all other people who are members of current group
+- Allow clicking on a user name in the list enable the user to compose an email
+- Display a gold star if you are a member of the current group
+- the styling is very barebones. css time ;-)
+- this doesn't inspire trust, because the pages look so basic
+- He wants an easy way to see the groups that a user is involved in
+- The user should be able to distinguish the article and groups the user is involved
+
